@@ -1,6 +1,6 @@
 Spoofer only needed if hwid banned
 
-1. disable all anti cheats
+1. disable all anti virus
 2. close rob run
 3. open TrentTuningRR.exe
 4. wait till "driver loaded"
